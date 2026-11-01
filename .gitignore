@@ -1,0 +1,67 @@
+# ==========================================
+# Game ROMs & Binary Dumps
+# ==========================================
+*.gba
+*.sav
+*.elf
+*.bin
+*.map
+*.dump
+
+# ==========================================
+# External Reference & Temporary Working Dirs
+# ==========================================
+ref/
+tools/
+scratch/
+
+# ==========================================
+# Local Reverse Engineering & Analysis Tools
+# ==========================================
+ghidra/
+*.gpr
+*.rep/
+graphify-out/
+
+# ==========================================
+# Build Artifacts
+# ==========================================
+build/
+dist/
+*.o
+*.a
+*.s.tmp
+*.d
+*.bat
+
+# ==========================================
+# Python, UV & Environment Secrets
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.python-version
+.pytest_cache/
+*.env
+*.env.*
+*.key
+*.pem
+credentials.*
+
+# ==========================================
+# Assistant & Workspace Metadata
+# ==========================================
+.gemini/
+.agents/
+.cursor/
+*.log
+transcript*.jsonl
+
+# ==========================================
+# OS & Editor Artifacts
+# ==========================================
+.zed/
+.vscode/
+.idea/
+*.swp
